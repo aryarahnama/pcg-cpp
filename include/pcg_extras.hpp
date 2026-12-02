@@ -39,7 +39,8 @@
 #include <cstring>
 #include <cassert>
 #include <limits>
-#include <iostream>
+#include <istream>
+#include <ostream>
 #include <type_traits>
 #include <utility>
 #include <locale>

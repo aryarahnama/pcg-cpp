@@ -80,7 +80,8 @@
 #include <cstring>
 #include <cassert>
 #include <limits>
-#include <iostream>
+#include <istream>
+#include <ostream>
 #include <iterator>
 #include <type_traits>
 #include <utility>
